@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F1 主页</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html">首页</a>
+  <a href="drivers.html">车手</a>
+  <a href="teams.html">车队</a>
+  <a href="tracks.html">赛道</a>
+  <a href="leaderboard.html">积分榜</a>
+
+ 
+</nav>
+
+<!-- 视频背景 -->
+<video autoplay muted loop id="bg-video">
+  <source src="assets/videos/f1-intro.mp4" type="video/mp4" />
+  您的浏览器不支持 HTML5 视频。
+</video>
+
+
+<!-- 音乐播放器 -->
+<audio id="bg-music" loop></audio>
+
+<button id="music-toggle">🎵 开启音乐</button>
+
+<!-- 页面内容 -->
+<div class="overlay">
+  <h1>欢迎来到F1世界</h1>
+  <p>探索车手、车队与传奇赛道</p>
+  <a href="drivers.html" class="start-btn">进入</a>
+</div>
+
+
+
+
+  <script src="js/index.js"></script>
+
+
+
+</body>
+</html>

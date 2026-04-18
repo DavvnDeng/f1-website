@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 车队信息</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>F1 现役车队信息</h1>
+     <nav class="navbar">
+  <a href="index.html">首页</a>
+  <a href="drivers.html">车手</a>
+  <a href="teams.html">车队</a>
+  <a href="tracks.html">赛道</a>
+  <a href="leaderboard.html">积分榜</a>
+
+</nav>
+  </header>
+
+  <main id="teams-container" class="team-grid">
+    <!-- JS 动态插入卡片 -->
+  </main>
+
+  <!-- 弹窗结构 -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <img id="modal-logo" src="" alt="Team Logo">
+      <h2 id="modal-name"></h2>
+      <p id="modal-country"></p>
+      <p id="modal-founded"></p>
+      <p id="modal-championships"></p>
+      <p id="modal-drivers"></p>
+      <p id="modal-bio"></p>
+    </div>
+  </div>
+
+
+  <script src="js/teams.js"></script>
+
+</body>
+</html>

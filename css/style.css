@@ -1,0 +1,429 @@
+/* 通用卡片容器样式 */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* 每张车手卡片 */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  width: 220px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* 悬停上浮 + 阴影加深 */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  border-color: #ff3c3c;
+}
+
+/* 图片样式 + 动画 */
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* 文字样式 */
+.card h3 {
+  margin: 0.6rem 0 0.3rem;
+  font-size: 1.1rem;
+}
+.card p {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;
+}
+
+/* 可选：浮现的“查看详情”按钮 */
+.details-button {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ff3c3c;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.card:hover .details-button {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  position: relative;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content img {
+  width: 200px;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.close-btn {
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #999;
+}
+.close-btn:hover {
+  color: #ff3c3c;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+header {
+  background-color: #c8102e;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+nav a {
+  color: white;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+  border-color: white;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.team-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.team-card img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: white;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  text-align: center;
+}
+
+.modal-content img {
+  width: 100px;
+  margin-bottom: 1rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+/* ========== 地图赛道页面样式 ========== */
+
+#map-container {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 2rem auto;
+}
+
+#world-map {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.map-pin {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background-color: red;
+  border: 2px solid white;
+  border-radius: 50%;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.map-pin:hover {
+  transform: translate(-50%, -50%) scale(1.3);
+  background-color: #ff4444;
+}
+
+#track-info {
+  margin: 3rem auto;
+  padding: 1rem;
+  max-width: 1000px;
+}
+
+#track-country {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+#track-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.track-card {
+  display: flex;
+  flex-wrap: wrap; /* 小屏自动换行 */
+  gap: 1.2rem;
+  background-color: #f5f5f5;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  text-align: left;
+  transition: transform 0.2s;
+  align-items: flex-start;
+}
+
+.track-card:hover {
+  transform: translateY(-5px);
+}
+
+.track-card img {
+  width: 480px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;  /* ✅ 显示完整图片，不裁切 */
+  flex-shrink: 0;
+  background-color: #fff; /* 避免透明图像与背景冲突 */
+}
+
+.track-info-text {
+  flex: 1;
+  min-width: 280px;
+  font-size: 1.1rem; /* ✅ 字体大一点 */
+}
+
+.track-info-text h3 {
+  margin: 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+.track-info-text p {
+  margin: 0.4rem 0;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+.navbar {
+  background-color: #222;
+  padding: 0.8rem 1rem;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center; /* 居中导航 */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar a {
+  color: #eee;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a:focus {
+  background-color: #555;
+  color: #fff;
+}
+/* 视频背景 */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* 页面内容 */
+.overlay {
+  text-align: center;
+  color: white;
+  padding-top: 20vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.start-btn {
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #ff1c1c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.start-btn:hover {
+  background-color: #c70000;
+}
+
+/* 音乐按钮 */
+#music-toggle {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  font-size: 1.2rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+.leaderboard-container {
+  padding: 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.leaderboard-container h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #b40000;
+}
+
+.points-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.points-table th,
+.points-table td {
+  padding: 0.75rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.points-table th {
+  background-color: #e60000;
+  color: white;
+  font-weight: bold;
+}
+
+.points-table tr:hover {
+  background-color: #f9f9f9;
+}

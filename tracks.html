@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>F1 世界赛道一览</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    .map-container {
+      position: relative;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .map-container img {
+      width: 100%;
+      display: block;
+    }
+
+    .map-pin {
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      background: red;
+      border: 2px solid white;
+      border-radius: 50%;
+      cursor: pointer;
+      transform: translate(-50%, -50%);
+    }
+
+    #track-info {
+      margin: 2rem auto;
+      max-width: 1000px;
+      display: none;
+    }
+
+    #track-country {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .track-card {
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      gap: 1rem;
+      background: #f9f9f9;
+    }
+
+    .track-card img {
+      width: 200px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .track-card h3 {
+      margin: 0.5rem 0;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+  <a href="index.html">首页</a>
+  <a href="drivers.html">车手</a>
+  <a href="teams.html">车队</a>
+  <a href="tracks.html">赛道</a>
+  <a href="leaderboard.html">积分榜</a>
+
+</nav>
+
+  <h1 style="text-align:center;">🌍 F1 世界赛道地图</h1>
+
+  <div class="map-container" id="map-container">
+    <img src="assets/images/world-map.png" alt="世界地图" />
+    <!-- JS 自动插入钉点 -->
+  </div>
+
+  <section id="track-info">
+    <h2 id="track-country"></h2>
+    <div id="track-list"></div>
+  </section>
+
+
+  <script src="js/tracks.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+[
+  {
+    "country": "英国",
+    "tracks": [
+      {
+        "name": "银石赛道",
+        "englishName": "Silverstone Circuit",
+        "location": "北安普顿郡, 英国",
+        "length": "5.891 km",
+        "laps": 52,
+        "firstHeld": 1950,
+        "image": "assets/images/tracks/silverstone.jpg",
+        "bio": "赛道前身是二战时期的军用机场，是全世界汽车赛事最频繁的赛道之一，也是英国赛车工业的发源地。赛道速度很快，对车手和赛车极具挑战性，要求赛车有优秀的空气动力装置，车手普遍会采用中级的下压力调校。"
+      }
+    ]
+  },
+  {
+    "country": "意大利",
+    "tracks": [
+      {
+        "name": "蒙扎赛道",
+        "englishName": "Monza Circuit",
+        "location": "蒙扎, 意大利",
+        "length": "5.793 km",
+        "laps": 53,
+        "firstHeld": 1950,
+        "image": "assets/images/tracks/monza.jpg",
+        "bio": "是全年赛程中最快的赛道之一，最高时速超过 350 公里，平均时速超过 240 公里。赛道需要非常硬的调校和低下压力，车手需在悠长直路争取高速，在弯道中则要提高警觉。这里是法拉利车队的主场，意大利车迷热情高涨，赛场常变成红色海洋。"
+      }
+    ]
+  },
+  {
+    "country": "日本",
+    "tracks": [
+      {
+        "name": "铃鹿赛道",
+        "englishName": "Suzuka Circuit",
+        "location": "三重县, 日本",
+        "length": "5.807 km",
+        "laps": 53,
+        "firstHeld": 1987,
+        "image": "assets/images/tracks/suzuka.jpg",
+        "bio": "赛道布局独特，呈 “8” 字形，有许多高速弯道和复合弯道，对赛车的平衡性和车手的操控技术要求极高，是车手们非常喜欢的赛道之一。这里曾见证了许多 F1 世界冠军的诞生，比赛竞争激烈，充满了戏剧性。"
+      }
+    ]
+  },
+  {
+    "country": "摩纳哥",
+    "tracks": [
+      {
+        "name": "摩纳哥街道赛",
+        "englishName": "Monaco Grand Prix",
+        "location": "摩纳哥公国",
+        "length": "3.337 km",
+        "laps": 78,
+        "firstHeld": 1950,
+        "image": "assets/images/tracks/monaco.jpg",
+        "bio": "是 F1 赛道中最著名的街道赛道，以狭窄、多弯和高难度著称，赛道两旁是高楼大厦和护栏，没有缓冲区，车手稍有失误就会撞车，对车手的技术和心理素质要求极高。摩纳哥大奖赛是 F1 赛事中最具声望的比赛之一，具有独特的魅力和极高的观赏性。"
+      }
+    ]
+  },
+  {
+    "country": "中国",
+    "tracks": [
+      {
+        "name": "上海国际赛车场",
+        "englishName": "Shanghai International Circuit",
+        "location": "上海, 中国",
+        "length": "5.451 km",
+        "laps": 56,
+        "firstHeld": 2004,
+        "image": "assets/images/tracks/shanghai.jpg",
+        "bio": "由国际著名赛道设计公司 Tilke 设计，赛道拥有多个不同速度和半径的弯道，最长直道长度约 1.175 公里，赛道特性对赛车的动力、操控性和空气动力学性能都有较高要求。上海大奖赛是 F1 在亚洲的重要赛事，吸引了大量国内外车迷前来观赛。"
+      }
+    ]
+  },
+  {
+    "country": "美国",
+    "tracks": [
+      {
+        "name": "美洲赛道",
+        "englishName": "Circuit of the Americas",
+        "location": "德克萨斯州奥斯汀",
+        "length": "5.513 km",
+        "laps": 56,
+        "firstHeld": 2012,
+        "image": "assets/images/tracks/austin.jpg",
+        "bio": "由赫尔曼 - 提克设计，是一条现代化的中速赛道，拥有 12 号弯等多个超车点，赛道设计融合了银石、铃鹿等传统赛道的元素，还设有露天演出舞台，美国大奖赛期间这里会成为全美关注焦点"
+      },
+      {
+        "name": "迈阿密国际赛道",
+        "englishName": "Miami International Autodrome",
+        "location": "佛罗里达州迈阿密",
+        "length": "5.412 km",
+        "laps": 57,
+        "firstHeld": 2021,
+        "image": "assets/images/tracks/miami.jpg",
+        "bio": "赛道整体较为平坦，有三个 DRS 区域创造超车机会，赛道穿过体育场的设计与澳大利亚阿尔伯特公园赛道相似，周边充满了迈阿密的海滩和艺术氛围，为赛事增添了独特的魅力。"
+      },
+      {
+        "name": "拉斯维加斯街道赛道",
+        "englishName": "Las Vegas Street Circuit",
+        "location": "内华达州拉斯维加斯",
+        "length": "6.201 km",
+        "laps": 50,
+        "firstHeld": 2023,
+        "image": "assets/images/tracks/lasvegas.jpg",
+        "bio": "这是一条 F1 街道赛赛道，拥有三条直道、一段连续的高速弯和一个减速弯部分，赛道预计最高时速可达 342km/h，拉斯维加斯的夜景为比赛增添了别样的风情。"
+      }
+    ]
+  },
+  {
+    "country": "巴西",
+    "tracks": [
+      {
+        "name": "英特拉格斯赛道",
+        "englishName": "Interlagos Circuit",
+        "location": "圣保罗",
+        "length": "4.309 km",
+        "laps": 71,
+        "firstHeld": 1973,
+        "image": "assets/images/tracks/interlagos.jpg",
+        "bio": "逆1940 年由私人建造并开放使用，后经多次改造，是一条逆时针赛道，赛道崎岖颠簸，多数弯道为左弯，对车手颈部考验大，比赛中较适合的下压力调校是由中级到高级，对车手体能要求极高"
+      }
+    ]
+  },
+  {
+    "country": "阿联酋",
+    "tracks": [
+      {
+        "name": "亚斯码头赛道",
+        "englishName": "Yas Marina Circuit",
+        "location": "阿布扎比, 亚斯岛",
+        "length": "5.554 km",
+        "laps": 55,
+        "firstHeld": 2009,
+        "image": "assets/images/tracks/yasmarina.jpg",
+        "bio": "是一条现代化的夜间赛道，赛道设计独特，拥有多个高速弯和长直道，赛道周边设施豪华，亚斯码头赛道的灯光系统使其在夜间比赛时呈现出美轮美奂的效果，给车手和观众带来独特的体验。"
+      }
+    ]
+  },
+  {
+    "country": "西班牙",
+    "tracks": [
+      {
+        "name": "加泰罗尼亚赛道",
+        "englishName": "Circuit de Barcelona-Catalunya",
+        "location": "巴塞罗那, 蒙特梅洛",
+        "length": "4.655 km",
+        "laps": 66,
+        "firstHeld": 1991,
+        "image": "assets/images/tracks/barcelona.jpg",
+        "bio": "赛道布局具有挑战性，有多个不同类型的弯道组合，包括高速弯、低速弯和发卡弯等，是一条对赛车调校和车手技术要求都很高的赛道，也是 F1 赛季中重要的传统赛道之一。"
+      }
+    ]
+  },
+  {
+    "country": "加拿大",
+    "tracks": [
+      {
+        "name": "维伦纽夫赛道",
+        "englishName": "Circuit Gilles Villeneuve",
+        "location": "蒙特利尔, 圣母岛",
+        "length": "4.361 km",
+        "laps": 70,
+        "firstHeld": 1978,
+        "image": "assets/images/tracks/canada.jpg",
+        "bio": "以加拿大著名车手吉尔斯・维伦纽夫命名，赛道具有挑战性，有一些快速弯道和需要精准操控的区域，赛道周围风景优美，可以俯瞰蒙特利尔市的城市景观，比赛期间吸引了大量加拿大车迷前来观赛。"
+      }
+    ]
+  }
+]

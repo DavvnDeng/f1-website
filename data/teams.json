@@ -1,0 +1,92 @@
+ [
+    {
+        "name": "梅赛德斯 - AMG马石油车队",
+        "englishName": "Mercedes - AMG Petronas F1 Team",
+        "logo": "assets/images/teams/mercedes.png",
+        "country": "英国",
+        "founded": 1954,
+        "championships": 7,
+        "bio": "车队最早可追溯到1954年，以戴姆勒奔驰名义参加比赛，2010年奔驰收购布朗GP车队后重新回归。2014年 - 2021年连续7年夺得总冠军，成为21世纪的传奇车队之一。"
+    },
+    {
+        "name": "红牛本田车队",
+        "englishName": "Red Bull Honda F1 Team",
+        "logo": "assets/images/teams/red_bull.png",
+        "country": "英国",
+        "founded": 2005,
+        "championships": 4,
+        "bio": "由奥地利红牛饮料公司成立，虽为非厂商车队，但已能独立研发空气动力学、底盘、引擎等，且均达冠军级别。2010年 - 2013年拿下4届总冠军，车队实力强大，赛车速度快。"
+    },
+    {
+        "name": "法拉利车队",
+        "englishName": "Ferrari",
+        "logo": "assets/images/teams/ferrari.png",
+        "country": "意大利",
+        "founded": 1926,
+        "championships": 16,
+        "bio": "1926年成立，其历史甚至比F1还早24年，是F1历史上最成功的车队之一，被称为“红魔”，以标志性的法拉利红闻名。"
+    },
+    {
+        "name": "迈凯伦车队",
+        "englishName": "McLaren F1 Team",
+        "logo": "assets/images/teams/mclaren.png",
+        "country": "英国",
+        "founded": 1966,
+        "championships": 8,
+        "bio": "1966年开始参加F1大奖赛，是F1车坛的老牌强队，经历过财政困难后逐渐恢复，逐渐重回巅峰。"
+    },
+    {
+        "name": "阿尔卑斯车队",
+        "englishName": "Alpine F1 Team",
+        "logo": "assets/images/teams/alpine.png",
+        "country": "法国",
+        "founded": 1977,
+        "championships": 2,
+        "bio": "其前身为雷诺车队，2005 - 2006年阿隆索帮助雷诺拿下2个冠军。后更名为阿尔卑斯车队，延续其荣耀。"
+    },
+    {
+        "name": "索伯车队",
+        "englishName": "Kick Sauber F1 Team",
+        "logo": "assets/images/teams/kick_sauber.png",
+        "country": "瑞士",
+        "founded": 1993,
+        "championships": 0,
+        "bio": "最早是一支私人车队，后逐渐专业化。曾用名有阿尔法·罗密欧竞速、索伯BMW等，是F1老牌劲旅之一。"
+    },
+    {
+        "name": "阿尔法托利车队",
+        "englishName": "AlphaTauri F1 Team",
+        "logo": "assets/images/teams/rb.png",
+        "country": "意大利",
+        "founded": 2005,
+        "championships": 0,
+        "bio": "前身为红牛二队，是红牛车队的卫星队，旨在培养青年车手。曾在2008年超越主队，表现亮眼。"
+    },
+    {
+        "name": "阿斯顿·马丁车队",
+        "englishName": "Aston Martin F1 Team",
+        "logo": "assets/images/teams/aston_martin.png",
+        "country": "英国",
+        "founded": 1960,
+        "championships": 0,
+        "bio": "阿斯顿·马丁以英国赛车绿为特色，历史悠久，致力于提升F1表现，不断突破自我极限。"
+    },
+    {
+        "name": "威廉姆斯车队",
+        "englishName": "Williams",
+        "logo": "assets/images/teams/williams.png",
+        "country": "英国",
+        "founded": 1977,
+        "championships": 9,
+        "bio": "F1历史最成功的私人车队之一，曾多次夺冠，虽经历低谷，但仍有极高影响力和传承价值。"
+    },
+    {
+        "name": "哈斯车队",
+        "englishName": "Haas F1 Team",
+        "logo": "assets/images/teams/haas.png",
+        "country": "美国",
+        "founded": 2014,
+        "championships": 0,
+        "bio": "由美国哈斯机床老板创立，是F1唯一美系车队，与法拉利合作紧密，追求技术突破。"
+    }
+]
